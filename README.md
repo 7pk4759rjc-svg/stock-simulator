@@ -7,6 +7,8 @@ A Python script that simulates 100 possible future price paths for a stock over 
 I built this as an introductory project to explore how quantitative finance uses randomness and statistics to model market risk.
 
 Instead of trying to guess a single future price, the script generates random daily percentage returns based on a normal distribution (bell curve). It runs 100 separate simulations from the same £100 starting price and plots every path on a single chart to show the range of best-case, worst-case, and average outcomes.
+<img width="1257" height="553" alt="image" src="https://github.com/user-attachments/assets/590ae565-d2a6-49b1-8025-2d0482a0da5b" />
+
 
 At the end of the run, it outputs:
 - The average final price across all 100 simulations
